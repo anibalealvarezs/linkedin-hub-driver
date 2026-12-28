@@ -18,9 +18,6 @@ class LinkedInAuthProvider extends BaseAuthProvider implements
     public const array DEFAULT_ORGANIC_SCOPES = [
         'rw_organization_admin',
         'r_organization_social',
-        'openid',
-        'profile',
-        'email',
     ];
 
     /** @var array<string, mixed> */
